@@ -112,7 +112,7 @@ const programs = defineCollection({
     // program speaks for these people rather than for the whole network;
     // shown under the hero so readers see up front whose proposal it is.
     creators: z.array(z.string()).default([]),
-    // A draft's warning banner, shown right under the hero: says the page
+    // A draft's warning banner, shown at the end of the page: says the page
     // isn't finished and lists, as accordion items, what still has to be
     // checked and where. Remove it from the frontmatter once the page is done.
     draftNotice: z
