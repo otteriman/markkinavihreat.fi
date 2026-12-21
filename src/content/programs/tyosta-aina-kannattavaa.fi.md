@@ -70,13 +70,11 @@ Kuun lopussa Kela laskee tukesi uudelleen. Koska tienasit, tukesi pienenee täsm
 
 Kela ei laskenut väärin. Toimeentulotuessa palkka vähennetään tuesta euro eurosta, ja niin on tehty maaliskuusta 2026 lähtien.
 
-## Sama kymppi, eri lopputulos
-
-Verrataan yksinhuoltajaa IT-asiantuntijaan, joka tienaa 6 000 euroa kuussa.
+## Kun tienaat kympin lisää, paljonko siitä jää sinulle?
 
 [kuvaaja: kymmenen-kolikkoa]
 
-IT-asiantuntijalle jää kympistä noin puolet. Yksinhuoltajalle ei jää mitään, koska Kela pienentää hänen tukeaan jokaisella eurolla, jonka hän tienaa.
+Verrataan yksinhuoltajaa IT-asiantuntijaan, joka tienaa 6 000 euroa kuussa. IT-asiantuntijalle jää kympistä noin puolet. Yksinhuoltajalle ei jää mitään, koska Kela pienentää hänen tukeaan jokaisella eurolla, jonka hän tienaa.
 
 [laskelma: Miten luvut on laskettu?]
 IT-asiantuntija tienaa 6 000 euroa kuussa. Kympin lisäpalkasta menee veroihin ja maksuihin 5,11 euroa, ja hänelle jää 4,89 euroa.

@@ -34,11 +34,8 @@ function coins(split: ExtraPaySplit): boolean[] {
 }
 ---
 
-<figure class="my-10">
-  <figcaption class="mb-8 text-2xl leading-tight font-extrabold sm:text-3xl">
-    Kun tienaat kympin lisää, paljonko siitä jää sinulle?
-  </figcaption>
-
+<!-- No visible caption: the program section's heading asks the chart's question. -->
+<figure class="my-10" aria-label="Kun tienaat kympin lisää, paljonko siitä jää sinulle?">
   <div class="space-y-8">
     {
       rows.map((row) => (
