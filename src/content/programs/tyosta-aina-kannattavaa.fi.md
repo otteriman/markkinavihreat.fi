@@ -94,7 +94,9 @@ Sama toistuu, vaikka tunteja tulisi paljon enemmän.
 
 Esimerkkimme yksinhuoltaja voi tehdä töitä 86 tuntia kuussa, eli yli puolet kokoaikatyöstä, ja hänelle jää siitä käteen 0 euroa. Täydestä työkuukaudesta jää noin 430 euroa. Se on alle kolme euroa tunnilta.
 
-Keikat, osa-aikatyö ja yksittäiset vuorot ovat monelle se tapa, jolla työelämään palataan. Juuri ne ovat nyt rahallisesti arvottomia. Moni tekee niitä silti, koska työ antaa muutakin kuin rahaa. Mutta kun joku kysyy, miksi ihmiset eivät ota pieniä töitä vastaan, vastaus on tässä kuvassa.
+Keikat, osa-aikatyö ja yksittäiset vuorot ovat monelle se tapa, jolla työelämään palataan. Juuri ne ovat nyt rahallisesti arvottomia. Moni tekee niitä silti, koska kokee sen velvollisuudekseen. Mutta kyllä tehdystä työstä kuuluu palkita tekijää myös rahallisesti. Tekisitkö sinä 80h/kk töitä ilman että siitä jää sinulle käteen euroakaan?
+
+Jos joku kysyy miksi ihmiset eivät ota pieniä töitä vastaan, vastaus on tässä kuvassa.
 
 ## Suomen suurimmat veroprosentit ovat vähätuloisilla
 
