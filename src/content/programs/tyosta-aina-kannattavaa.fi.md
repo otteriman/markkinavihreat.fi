@@ -68,7 +68,7 @@ Kuun lopussa Kela laskee tukesi uudelleen. Koska tienasit, tukesi pienenee täsm
 
 [kuvaaja: tilinauha]
 
-Kela ei laskenut väärin. Toimeentulotuessa palkka vähennetään tuesta euro eurosta, ja niin on tehty maaliskuusta 2026 lähtien.
+Toimeentulotuessa palkkatulot vähennetään tuesta täysimääräisesti. Vastaavanlainen ongelma on myös monilla muilla tuilla ja niiden yhdistelmillä.
 
 ## Kun tienaat kympin lisää, paljonko siitä jää sinulle?
 
