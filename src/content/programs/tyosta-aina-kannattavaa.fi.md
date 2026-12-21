@@ -86,15 +86,13 @@ Toimeentulotuen perusosat ovat 665,19 euroa (yksinhuoltaja) ja 375,98 euroa (lap
 Palkka on kaupan alan työehtosopimuksen mukainen, 2 101 euroa kuussa eli 13,13 euroa tunnilta. IT-asiantuntijalla ei ole lapsia eikä kirkollisveroa. Verot on laskettu vuoden 2026 veroasteikoilla ja keskimääräisellä kunnallisveroprosentilla 7,57.
 Laskelmassa ei ole mukana Kelan yleistukea. Luvut ovat tässä luonnoksessa viitteellisiä.
 
-## Miksi tämä on iso ongelma
-
-Sama toistuu, vaikka tunteja tulisi paljon enemmän.
+## Tekisitkö sinä töitä 80h/kk korvauksetta?
 
 [kuvaaja: tunnit-ja-raha]
 
 Esimerkkimme yksinhuoltaja voi tehdä töitä 86 tuntia kuussa, eli yli puolet kokoaikatyöstä, ja hänelle jää siitä käteen 0 euroa. Täydestä työkuukaudesta jää noin 430 euroa. Se on alle kolme euroa tunnilta.
 
-Keikat, osa-aikatyö ja yksittäiset vuorot ovat monelle se tapa, jolla työelämään palataan. Juuri ne ovat nyt rahallisesti arvottomia. Moni tekee niitä silti, koska kokee sen velvollisuudekseen. Mutta kyllä tehdystä työstä kuuluu palkita tekijää myös rahallisesti. Tekisitkö sinä 80h/kk töitä ilman että siitä jää sinulle käteen euroakaan?
+Keikat, osa-aikatyö ja yksittäiset vuorot ovat monelle se tapa, jolla työelämään palataan. Juuri ne ovat nyt rahallisesti arvottomia. Moni tekee niitä silti, koska kokee sen velvollisuudekseen. Mutta kyllä tehdystä työstä kuuluu palkita tekijää myös rahallisesti.
 
 Jos joku kysyy miksi ihmiset eivät ota pieniä töitä vastaan, vastaus on tässä kuvassa.
 

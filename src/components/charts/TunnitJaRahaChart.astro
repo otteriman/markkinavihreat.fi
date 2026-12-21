@@ -64,12 +64,10 @@ const counterData = JSON.stringify(real.map((p) => Math.round(p.total)))
 ---
 
 <figure class="my-10" data-hours-chart data-points={counterData}>
-  <figcaption class="mb-2 text-2xl leading-tight font-extrabold sm:text-3xl">
-    Paljonko työstä jää käteen?
+  <!-- No big caption: the program section's heading carries the chart's question. -->
+  <figcaption class="mb-6 opacity-80">
+    Paljonko yksinhuoltajalle jää käteen kuukauden työtunneista.
   </figcaption>
-  <p class="mb-6 opacity-80">
-    Yksinhuoltajan työtunnit kuukaudessa ja se, paljonko niistä jää hänelle.
-  </p>
 
   <p class="mb-3 text-lg font-bold tabular-nums" aria-hidden="true">
     <span data-counter-hours>{last.hours}</span> h töitä →
