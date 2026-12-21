@@ -60,7 +60,7 @@ draftNotice:
 
 Jos saat toimeentulotukea ja teet muutaman tunnin töitä, sinulle ei jää niistä tunneista euroakaan. Me markkinavihreät haluamme muuttaa tämän.
 
-## Yksi vuoro, nolla euroa
+## Kaikesta työstä ei saa korvausta
 
 Olet yksinhuoltaja ja saat toimeentulotukea. Perjantaina lähikaupasta soitetaan ja kysytään, pääsisitkö huomenna aamuvuoroon kassalle. Pyydät naapuria katsomaan lasta ja menet.
 
